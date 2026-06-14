@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ContaBancaria/ContaBancaria.vcxproj" Id="b187bea7-6af1-4917-aca3-e26cb3f9ef8b" />
+</Solution>
